@@ -1,0 +1,143 @@
+.app {
+  min-height: 100vh;
+  padding: 60px 20px;
+}
+
+.app-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.app-header h1 {
+  margin: 0 0 10px;
+  font-size: 30px;
+}
+
+.app-header p {
+  margin: 0;
+  color: #777;
+}
+
+.add-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.add-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  outline: none;
+}
+
+.add-form input:focus {
+  border-color: #4f80e2;
+}
+
+.add-form button {
+  padding: 12px 18px;
+  color: white;
+  background: #4f80e2;
+  border: none;
+  border-radius: 7px;
+}
+
+.add-form button:hover {
+  background: #3869c7;
+}
+
+.todo-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+}
+
+.todo-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.todo-label input {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.completed .todo-label span {
+  color: #999;
+  text-decoration: line-through;
+}
+
+.delete-button {
+  flex-shrink: 0;
+  padding: 8px 12px;
+  color: white;
+  background: #e05252;
+  border: none;
+  border-radius: 6px;
+}
+
+.delete-button:hover {
+  background: #c83d3d;
+}
+
+.empty-message,
+.loading-message {
+  text-align: center;
+  color: #888;
+  padding: 20px 0;
+}
+
+.error-message {
+  padding: 12px;
+  margin-bottom: 20px;
+  color: #c62828;
+  background: #ffebee;
+  border-radius: 7px;
+}
+
+@media (max-width: 480px) {
+  .app {
+    padding: 25px 12px;
+  }
+
+  .app-container {
+    padding: 20px 15px;
+  }
+
+  .add-form {
+    flex-direction: column;
+  }
+
+  .add-form button {
+    width: 100%;
+  }
+}
