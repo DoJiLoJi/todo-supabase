@@ -23,7 +23,7 @@
 1. Склонировать репозиторий:
 
 ```bash
-git clone <ссылка-на-репозиторий>
+git clone https://github.com/DoJiLoJi/todo-supabase.git
 ```
 
 2. Перейти в папку проекта:
